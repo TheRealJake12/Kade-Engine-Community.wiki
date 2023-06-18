@@ -45,3 +45,51 @@ A Neat Function To Call Whenever Debugging Is
 `Debug.logTrace();`. The Trace Will Appear In The Logs Folder In The Current Log.
 
 **Note : There Are Other Functions That Exist Too.**
+
+# A Complete List Of Functions That Can Be Used With HScript. (With Arguments.)
+
+```Haxe
+create
+createPost
+update(elasped)
+stepHit(curStep)
+beatHit(curBeat)
+sectionHit(curSection)
+countdown
+countTick(3,2,1)
+ghostTap(what key was pressed)
+startSong
+resume
+notesUpdate
+noteMiss(note)
+updateAccuracy
+opponentNoteHit(note)
+goodNoteHit(note)
+playerOneTurn
+playerTwoTurn
+createTween(object,values,duration,options)
+createTweenNum(fromVal,toVal,duration,options)
+playVid(videoName)
+playVideoSprite(x,y,scaleX,scaleY,path)
+```
+# A Complete List Of Variables Already Defined.
+```
+bpm
+step
+mustHitSection
+PlayState
+game
+health
+camGame
+camHUD
+camFollow
+camZoom
+boyfriend
+dad
+gf
+notes
+strumLineNotes
+unspawnNotes
+```
+
+**Some Of These May Be Broken. You Can Also Get Variables / Call Functions From PlayState That Aren't Listed By Doing `game.FUNCTION` Or `game.VARIABLE`**
