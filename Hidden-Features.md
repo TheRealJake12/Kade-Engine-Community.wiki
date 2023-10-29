@@ -18,6 +18,7 @@ Then Make Sure You Have The Split Vocal Files In Your Song's Folder.
 
 You Can Also Have Different Vocal Tracks Per Difficulty / Chart(Added In 1.9).
 Change The "Audio Track" Text To Whatever Song Name You Want, As Long As The Files Are There.
+
 ![image](https://github.com/TheRealJake12/Kade-Engine-Community/assets/84357907/f5d07e40-87dc-4ebd-9a61-21a61b6923a0)
 
 https://github.com/TheRealJake12/Kade-Engine-Community/assets/84357907/852fa0dd-1783-469f-a852-acaa03808df1
