@@ -3,6 +3,24 @@
 There Are Many Features Added That Are Under Utilized Or Forgotten About.
 We Will List Some Features Added And How To Use Them.
 
+# Split Vocal Support.
+
+You Can Use Split Vocal Tracks(Added In 1.9) For The Player And The Opponent.
+Simply Check This Box In The Chart Editor And Then Reload The Audio.
+![image](https://github.com/TheRealJake12/Kade-Engine-Community/assets/84357907/0aafcfac-abc8-4d8c-9244-c938560b1396)
+
+Then Make Sure You Have The Split Vocal Files In Your Song's Folder.
+
+![image](https://github.com/TheRealJake12/Kade-Engine-Community/assets/84357907/22524e9a-0525-465d-9e5d-e498350fb1ea)
+
+# Different Audio Tracks Per Chart
+
+You Can Also Have Different Vocal Tracks Per Difficulty / Chart(Added In 1.9).
+Change The "Audio Track" Text To Whatever Song Name You Want, As Long As The Files Are There.
+![image](https://github.com/TheRealJake12/Kade-Engine-Community/assets/84357907/f5d07e40-87dc-4ebd-9a61-21a61b6923a0)
+
+https://github.com/TheRealJake12/Kade-Engine-Community/assets/84357907/852fa0dd-1783-469f-a852-acaa03808df1
+
 # Winning Icons
 
 Winning Icons (Added In 1.8.2) Are Used By Having A Character Icon With A Image Size Of 450x150.
