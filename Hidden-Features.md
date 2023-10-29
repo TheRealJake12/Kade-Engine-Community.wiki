@@ -7,6 +7,7 @@ We Will List Some Features Added And How To Use Them.
 
 You Can Use Split Vocal Tracks(Added In 1.9) For The Player And The Opponent.
 Simply Check This Box In The Chart Editor And Then Reload The Audio.
+
 ![image](https://github.com/TheRealJake12/Kade-Engine-Community/assets/84357907/0aafcfac-abc8-4d8c-9244-c938560b1396)
 
 Then Make Sure You Have The Split Vocal Files In Your Song's Folder.
