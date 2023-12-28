@@ -38,14 +38,10 @@ There Are 2 Note Types Built Into The Engine. Hurt, And Must Press.
 Hurt Notes Function As Follows
 ```
 Deals -0.8 Damage When Pressed.
-Will Not Play Any Animation When Pressed.
-Will Not Use Notesplashes.
 Not Hitting The Note Will Not Give Misses
 ```
 Must Press Notes Function As Follows
 ```
 When Missing The Note, It Will Deal -0.8 Damage.
 When Presing The Note, It Will Give 0.8 Health.
-Will Not Play Any Animation When Pressed.
-Will Not Use Notesplashes.
 ```
