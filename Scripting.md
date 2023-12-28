@@ -3,14 +3,14 @@ Cannot Be Used In Menus Or States.
 
 ### Notice Regarding Modcore
 
-**HScript Modcharts Cannot Be Used With Modcore. This Also Applies To Lua Modcharts. The Game Scans Using FileSystem Instead Of OpenFlAssets. This Means That The Game Cannot Detect Modcharts Using Modcore.**
+**Lua Modcharts Cannot Be Used With Modcore. The Game Scans Using FileSystem Instead Of OpenFlAssets. This Means That The Game Cannot Detect Modcharts Using Modcore.**
 
 
 # How Does It Work?
 
 The Game Will Scan A Chart Folder And See If It Contains A .hx File. It Shouldn't Matter What The Script Is Named (i.e : test.hx, script.hx).
 
-If You Want To Have A Script On Every Song, You Can Put A Script In Assets/Scripts/States/Playstate.
+If You Want To Have A Script On Every Song, You Can Put A Script In Assets/Scripts.
 
 **You Cannot Use Scripts In Other States. No MainMenuState. No FreeplayState. No Nothing.**
 
@@ -59,7 +59,6 @@ countdown
 countTick(3,2,1)
 ghostTap(what key was pressed)
 startSong
-resume
 notesUpdate
 noteMiss(note)
 updateAccuracy
@@ -67,10 +66,6 @@ opponentNoteHit(note)
 goodNoteHit(note)
 playerOneTurn
 playerTwoTurn
-createTween(object,values,duration,options)
-createTweenNum(fromVal,toVal,duration,options)
-playVid(videoName)
-playVideoSprite(x,y,scaleX,scaleY,path)
 ```
 # A Complete List Of Variables Already Defined.
 ```
