@@ -10,7 +10,7 @@ Cannot Be Used In Menus Or States.
 
 The Game Will Scan A Chart Folder And See If It Contains A .hx File. It Shouldn't Matter What The Script Is Named (i.e : test.hx, script.hx).
 
-If You Want To Have A Script On Every Song, You Can Put A Script In Assets/Scripts.
+If You Want To Have A Script On Every Song, You Can Put A Script In `Assets/Shared/Data/Scripts`.
 
 **You Cannot Use Scripts In Other States. No MainMenuState. No FreeplayState. No Nothing.**
 
