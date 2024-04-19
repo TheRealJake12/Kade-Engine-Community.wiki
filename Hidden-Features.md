@@ -8,7 +8,7 @@ We Will List Some Features Added And How To Use Them.
 You Can Use Split Vocal Tracks(Added In 1.9) For The Player And The Opponent.
 Simply Check This Box In The Chart Editor And Then Reload The Audio.
 
-![image](https://github.com/TheRealJake12/Kade-Engine-Community/assets/84357907/0aafcfac-abc8-4d8c-9244-c938560b1396)
+![image](https://github.com/TheRealJake12/Kade-Engine-Community/assets/84357907/1c62afd7-a992-40ed-836c-491ae695dfa3)
 
 Then Make Sure You Have The Split Vocal Files In Your Song's Folder.
 
@@ -19,9 +19,7 @@ Then Make Sure You Have The Split Vocal Files In Your Song's Folder.
 You Can Also Have Different Vocal Tracks Per Difficulty / Chart(Added In 1.9).
 Change The "Audio Track" Text To Whatever Song Name You Want, As Long As The Files Are There.
 
-![image](https://github.com/TheRealJake12/Kade-Engine-Community/assets/84357907/f5d07e40-87dc-4ebd-9a61-21a61b6923a0)
-
-https://github.com/TheRealJake12/Kade-Engine-Community/assets/84357907/852fa0dd-1783-469f-a852-acaa03808df1
+![image](https://github.com/TheRealJake12/Kade-Engine-Community/assets/84357907/2b36281d-a9d8-4658-8028-79655fd5fd1a)
 
 # Winning Icons
 
@@ -32,16 +30,50 @@ The Game Will Detect That It Has A Width Of 450 And Add The Last Frame As An Ani
 
 # Note Types
 
-Note Types (Added In 1.6) Have Been Through Many Changes Regarding Balance Changes And Bug Fixes
-There Are 2 Note Types Built Into The Engine. Hurt, And Must Press.
 
-Hurt Notes Function As Follows
+
+Note Types (Added In 1.6) Have Been Through Many Changes Regarding Balance Changes And Bug Fixes
+There Are 5 Note Types Built Into The Engine. Normal, Alt, Hurt, Must Press, No Animation, and GF.
+
+https://github.com/TheRealJake12/Kade-Engine-Community/assets/84357907/c0a599be-bd29-43ee-b942-9f44d86e37d5
+
+## Normal / Default Notes
 ```
-Deals -0.8 Damage When Pressed.
-Not Hitting The Note Will Not Give Misses
+Plays Sing Animations.
+Can Notesplash.
+Causes Misses.
+Lose 0.08 Health On Miss.
+The Bot Will Hit This Note.
+Will Rate / Give Combo.
+Will Play Hitsounds In The Chart Editor.
 ```
-Must Press Notes Function As Follows
+
+## Alt Notes
 ```
-When Missing The Note, It Will Deal -0.8 Damage.
-When Presing The Note, It Will Give 0.8 Health.
+Same As Normal / Default Notes.
+Plays Alt Animations When Hit (If The Character Has Them).
+```
+
+## Hurt Notes
+```
+Damage On Press : 0.8.
+Plays A Hurt Animation When Pressed.
+Has A Special Notesplash When Hit.
+Does Not Cause Misses.
+The Bot Will Not Hit It.
+Does Not Rate / Give Combo.
+Does Not Play Hitsounds In The Chart Editor.
+Slightly Harder To Hit Than Normal Notes.
+```
+
+## No Animation Notes
+```
+Same As Normal / Default Notes.
+Does Not Play Animations When Pressed.
+```
+
+## GF Notes
+```
+Same As Normal / Default Notes.
+Instead Of The Player Or Opponent Playing Animations, GF Will Play Them.
 ```
